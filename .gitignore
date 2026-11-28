@@ -1,0 +1,9 @@
+yoga-env/
+venv/
+__pycache__/
+*.pyc
+.env
+.ipynb_checkpoints/
+*.h5
+*.keras
+data/raw/Videos/
